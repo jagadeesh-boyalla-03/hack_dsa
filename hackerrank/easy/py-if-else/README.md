@@ -32,7 +32,7 @@ Print `Weird` if the number is weird.  Otherwise, print `Not Weird`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T12:21:10.074Z  
+**Submitted:** 2026-12-24T12:22:25.886Z  
 
 ```py
 #!/bin/python3
@@ -49,9 +49,9 @@ if __name__ == '__main__':
     n = int(input().strip())
     if n%2!=0:
         print('Weird')
-    elif n%2==0 and n in (2,5):
+    elif n%2==0 and n in range (2,5):
         print('Not Weird')
-    elif n%2==0 and n in range(6,20):
+    elif n%2==0 and n in range(6,21):
         print('Weird')
     elif n > 20 and n%2==0:
         print('Not Weird')
