@@ -31,14 +31,14 @@ Print the runner-up score.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T04:16:04.110Z  
+**Submitted:** 2026-12-30T14:57:23.267Z  
 
 ```py
 if __name__ == '__main__':
     n = int(input())
-    l = list(map(int, input().split()))
-    l = sorted(set(l), reverse=True)
-    print(l[1])
+    arr = map(int, input().split())
+    l2 = sorted(set(arr),reverse=True)
+    print(l2[1])
 
 ```
 
